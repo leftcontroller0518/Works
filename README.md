@@ -7,6 +7,9 @@
 
 |プラグイン|ver|リンク|種類|依頼者|
 |-|-|-|-|-|
+|画像を合成エフェクト|[v1.0.0](https://github.com/leftcontroller0518/CompositeImageEffect/latest)|[CompositeImageEffect](https://github.com/leftcontroller0518/CompositeImageEffect)||
+|図形テキスト|[v1.0.0](https://github.com/leftcontroller0518/TextShape/latest)|[TextShape](https://github.com/leftcontroller0518/TextShape)|図形|ハイさんgames|
+|テキストをシェイプ化|[v1.0.0](https://github.com/leftcontroller0518/TextToShape/latest)|[TextToShape](https://github.com/leftcontroller0518/TextToShape)|ユーティリティ||
 |リネーム|[v1.0.0](https://github.com/leftcontroller0518/ReName/releases/latest)|[ReName](https://github.com/leftcontroller0518/ReName)|ユーティリティ||
 |エコー|[v1.0.0](https://github.com/leftcontroller0518/Echo/releases/latest)|[Echo](https://github.com/leftcontroller0518/Echo)|映像エフェクト|つぎょ|
 |Searchable|[v1.0.0](https://github.com/leftcontroller0518/Searchable/releases/latest)|[Searchable](https://github.com/leftcontroller0518/Searchable)|ユーティリティ||
