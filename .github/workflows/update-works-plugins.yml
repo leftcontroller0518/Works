@@ -1,4 +1,4 @@
-name: Update Works Plugins Table
+name: Update Works Plugins and Fork Tables
 
 on:
   schedule:
@@ -20,13 +20,15 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Sync Plugins table from topic ymm4-plugin
+      - name: Sync Plugins and Fork tables
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Fork リポジトリを自動判別して README の Fork 表へ掲載する
+          WORKS_INCLUDE_FORKS: "true"
         run: python3 .github/scripts/update_works_plugins.py
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git diff --quiet || (git commit -am "chore: sync Plugins table from topic ymm4-plugin" && git push)
+          git diff --quiet || (git commit -am "chore: sync Plugins and Fork tables" && git push)
