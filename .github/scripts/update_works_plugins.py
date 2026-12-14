@@ -101,6 +101,14 @@ def latest_tag(full_name: str) -> str | None:
     return data.get("tag_name") if data else None
 
 
+GENERIC_TITLES = (
+    "ビルド方法", "デバッグ方法", "使用方法", "使い方", "インストール",
+    "導入方法", "コントリビューション", "contributing", "installation",
+    "usage", "how to build", "readme", "overview", "概要", "はじめに",
+    "getting started",
+)
+
+
 def readme_title(full_name: str) -> str | None:
     text = api_get(f"/repos/{full_name}/readme", accept="application/vnd.github.raw")
     if not text:
@@ -110,7 +118,9 @@ def readme_title(full_name: str) -> str | None:
         if m:
             title = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", m.group(1)).strip()
             title = re.sub(r"\s+for\s+YMM4$", "", title, flags=re.I)
-            return title or None
+            # 「ビルド方法」のような見出しはプラグイン名ではないので飛ばす。
+            if title and not title.lower().startswith(GENERIC_TITLES):
+                return title
     return None
 
 

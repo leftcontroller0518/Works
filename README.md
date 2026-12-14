@@ -27,6 +27,14 @@
 |プラグイン|元制作者様|リンク|PR|
 |-|-|-|-|
 |リリックモーションしながら登場退場|[いるかぁぁ様](https://github.com/Dolphin-kun)|[LyricMotion](https://github.com/leftcontroller0518/LyricMotion)|[#2](https://github.com/Dolphin-kun/LyricMotion/pull/2)|
+|YMM API Docs コンテンツ作成ガイド|[p-rer様](https://github.com/p-rer)|[YMM-API-Docs](https://github.com/leftcontroller0518/YMM-API-Docs)|[#28](https://github.com/p-rer/YMM-API-Docs/pull/28)|
+|YukkuriMovieMaker.Plugin.Community|[manju summoner様](https://github.com/manju-summoner)|[YukkuriMovieMaker.Plugin.Community](https://github.com/leftcontroller0518/YukkuriMovieMaker.Plugin.Community)|-|
+|YMM4 エフェクト内エフェクトプラグイン (EffectInEffectPlugin)|[yukkurinadi様](https://github.com/yukkurinadi)|[YMM4-Effect-in-Effect-Plugin](https://github.com/leftcontroller0518/YMM4-Effect-in-Effect-Plugin)|-|
+|YukkuriMovieMaker4PluginSamples|[manju summoner様](https://github.com/manju-summoner)|[YukkuriMovieMaker4PluginSamples](https://github.com/leftcontroller0518/YukkuriMovieMaker4PluginSamples)|-|
+|ノード|[p-rer様](https://github.com/p-rer)|[Node](https://github.com/leftcontroller0518/Node)|[#17](https://github.com/p-rer/Node/pull/17)|
+|図形貼り付け|[HAIsanGames様](https://github.com/HAIsanGames813)|[AddShapeEffect](https://github.com/leftcontroller0518/AddShapeEffect)|[#3](https://github.com/HAIsanGames813/AddShapeEffect/pull/3)|
+|SinTachiePlugin|[sinβ様](https://github.com/sinBetaKun)|[SinTachiePlugin](https://github.com/leftcontroller0518/SinTachiePlugin)|[#28](https://github.com/sinBetaKun/SinTachiePlugin/pull/28)|
+|「物理演算」プラグイン|[いるかぁぁ様](https://github.com/Dolphin-kun)|[YMM4Physics2D](https://github.com/leftcontroller0518/YMM4Physics2D)|-|
 
 ### Not open to the public
 |プラグイン|没理由|依頼者|
