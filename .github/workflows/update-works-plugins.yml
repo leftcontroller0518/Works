@@ -1,6 +1,8 @@
 name: Update Works Plugins and Fork Tables
 
 on:
+  push:
+    branches: [main]
   schedule:
     # 毎日 09:17 JST (00:17 UTC)
     - cron: "17 0 * * *"
@@ -31,4 +33,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git diff --quiet || (git commit -am "chore: sync Plugins and Fork tables" && git push)
+          # 日付更新ワークフローが先にpushしていた場合に備え、rebaseしてからpushする
+          git diff --quiet || (git commit -am "chore: sync Plugins and Fork tables" && git pull --rebase -X theirs origin main && git push)
