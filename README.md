@@ -7,21 +7,24 @@
 
 |プラグイン|ver|リンク|種類|依頼者|
 |-|-|-|-|-|
-|画像を合成エフェクト|[v1.0.0](https://github.com/leftcontroller0518/CompositeImageEffect/latest)|[CompositeImageEffect](https://github.com/leftcontroller0518/CompositeImageEffect)|映像エフェクト||
-|図形テキスト|[v1.0.0](https://github.com/leftcontroller0518/TextShape/latest)|[TextShape](https://github.com/leftcontroller0518/TextShape)|図形|ハイさんgames|
-|テキストをシェイプ化|[v1.0.0](https://github.com/leftcontroller0518/TextToShape/latest)|[TextToShape](https://github.com/leftcontroller0518/TextToShape)|ユーティリティ||
-|リネーム|[v1.0.0](https://github.com/leftcontroller0518/ReName/releases/latest)|[ReName](https://github.com/leftcontroller0518/ReName)|ユーティリティ||
+|画像を合成エフェクト|[v1.0.0](https://github.com/leftcontroller0518/CompositeImageEffect/releases/latest)|[CompositeImageEffect](https://github.com/leftcontroller0518/CompositeImageEffect)|映像エフェクト||
+|図形テキスト|[v1,0.0](https://github.com/leftcontroller0518/TextShape/releases/latest)|[TextShape](https://github.com/leftcontroller0518/TextShape)|図形|ハイさんgames|
+|テキストをシェイプ化|[v1.0.0](https://github.com/leftcontroller0518/TextToShape/releases/latest)|[TextToShape](https://github.com/leftcontroller0518/TextToShape)|ユーティリティ||
+|リネーム|[v1.1.0](https://github.com/leftcontroller0518/ReName/releases/latest)|[ReName](https://github.com/leftcontroller0518/ReName)|ユーティリティ||
 |エコー|[v1.0.0](https://github.com/leftcontroller0518/Echo/releases/latest)|[Echo](https://github.com/leftcontroller0518/Echo)|映像エフェクト|つぎょ|
 |Searchable|[v1.0.0](https://github.com/leftcontroller0518/Searchable/releases/latest)|[Searchable](https://github.com/leftcontroller0518/Searchable)|ユーティリティ||
-|チャンネルリマップ|[v1.0.0](https://github.com/leftcontroller0518/ChannelRemap/releases/latest)|[ChannnelReamp](https://github.com/leftcontroller0518/ChannelRemap)|映像エフェクト|おやすみ|
+|チャンネルリマップ|[v1.0.0](https://github.com/leftcontroller0518/ChannelRemap/releases/latest)|[ChannelRemap](https://github.com/leftcontroller0518/ChannelRemap)|映像エフェクト|おやすみ|
 |タービュレントディスプレイス|[v1.0.0](https://github.com/leftcontroller0518/TurbulentDisplace/releases/latest)|[TurbulentDisplace](https://github.com/leftcontroller0518/TurbulentDisplace)|映像エフェクト|haruno|
-|システムフォント変更|[v1.0.0](https://github.com/leftcontroller0518/YMM4_FontChanger/releases/latest)|[YMM4_FontChanger](https://github.com/leftcontroller0518/YMM4_FontChanger/releases/latest)|ユーティリティ||
-|エラスティックベジェ|[v1.0.0](https://github.com/leftcontroller0518/ElasticBezierEasing/releases/latest)|[ElasticBezierEasing](https://github.com/leftcontroller0518/ElasticBezierEasing/releases/latest)|イージング||
-|エフェクトブラウザ|[v2.0.0](https://github.com/leftcontroller0518/EffectBrowserToolPlugin/releases/latest)|[EffectBrowserToolPlugin](https://github.com/leftcontroller0518/EffectBrowserToolPlugin/releases/latest)|ツール|まっちゃMC（一部）|
-|Blobinもどき|[v1.1.0](https://github.com/leftcontroller0518/Blobin_modoki/releases/latest)|[Blobin_modoki](https://github.com/leftcontroller0518/Blobin_modoki/releases/latest)|映像エフェクト||
-|ColorPicker+|[v1.1.0](https://github.com/leftcontroller0518/colorpicker_plus/releases/latest)|[colorpicker_plus](https://github.com/leftcontroller0518/colorpicker_plus/releases/latest)|ユーティリティ|きうい|
-|正多面体プラグイン|[v1.0.1](https://github.com/leftcontroller0518/RegularPolyhedron/releases/latest)|[RegularPolyhedron](https://github.com/leftcontroller0518/RegularPolyhedron/releases/latest)|図形||
+|システムフォント変更|[1.0.0](https://github.com/leftcontroller0518/YMM4_FontChanger/releases/latest)|[YMM4_FontChanger](https://github.com/leftcontroller0518/YMM4_FontChanger)|ユーティリティ||
+|エラスティックベジェ|[1.1.0](https://github.com/leftcontroller0518/ElasticBezierEasing/releases/latest)|[ElasticBezierEasing](https://github.com/leftcontroller0518/ElasticBezierEasing)|イージング||
+|エフェクトブラウザ|[2.0.0](https://github.com/leftcontroller0518/EffectBrowserToolPlugin/releases/latest)|[EffectBrowserToolPlugin](https://github.com/leftcontroller0518/EffectBrowserToolPlugin)|ツール|まっちゃMC（一部）|
+|Blobinもどき|[1.1.0](https://github.com/leftcontroller0518/Blobin_modoki/releases/latest)|[Blobin_modoki](https://github.com/leftcontroller0518/Blobin_modoki)|映像エフェクト||
+|ColorPicker+|[1.1.0](https://github.com/leftcontroller0518/colorpicker_plus/releases/latest)|[colorpicker_plus](https://github.com/leftcontroller0518/colorpicker_plus)|ユーティリティ|きうい|
+|正多面体プラグイン|[v1.0.1](https://github.com/leftcontroller0518/RegularPolyhedron/releases/latest)|[RegularPolyhedron](https://github.com/leftcontroller0518/RegularPolyhedron)|図形||
 |画像ウィンドウ|[v1.0.0](https://leftcomtroller.booth.pm/items/8479645)|[ImageWindowFreeBoard](https://leftcomtroller.booth.pm/items/8479645)|ツール|あかゔい|
+|YMM4プラグインテンプレート|[v1.0.0](https://github.com/leftcontroller0518/YMM4plugin_template/releases/latest)|[YMM4plugin_template](https://github.com/leftcontroller0518/YMM4plugin_template)|テンプレート||
+|Slope Blur|[v1.0.0](https://github.com/leftcontroller0518/SlopeBlur/releases/latest)|[SlopeBlur](https://github.com/leftcontroller0518/SlopeBlur)|映像エフェクト||
+|YMM4.UiHookLib|-|[YMM4.UiHookLib](https://github.com/leftcontroller0518/YMM4.UiHookLib)|ライブラリ||
 
 ## Fork
 |プラグイン|元制作者様|リンク|PR|
