@@ -9,7 +9,7 @@
 |-|-|-|-|-|
 |画像を合成エフェクト|[v1.0.0](https://github.com/leftcontroller0518/CompositeImageEffect/releases/latest)|[CompositeImageEffect](https://github.com/leftcontroller0518/CompositeImageEffect)|映像エフェクト||
 |図形テキスト|[v1,0.0](https://github.com/leftcontroller0518/TextShape/releases/latest)|[TextShape](https://github.com/leftcontroller0518/TextShape)|図形|ハイさんgames|
-|テキストをシェイプ化|[v1.0.0](https://github.com/leftcontroller0518/TextToShape/releases/latest)|[TextToShape](https://github.com/leftcontroller0518/TextToShape)|ユーティリティ||
+|テキストをシェイプ化|[v1.0.0](https://github.com/leftcontroller0518/TextToShape/releases/latest)|[TextToShape](https://github.com/leftcontroller0518/TextToShape)|ユーティリティ|とくめー|
 |リネーム|[v1.1.0](https://github.com/leftcontroller0518/ReName/releases/latest)|[ReName](https://github.com/leftcontroller0518/ReName)|ユーティリティ||
 |エコー|[v1.0.0](https://github.com/leftcontroller0518/Echo/releases/latest)|[Echo](https://github.com/leftcontroller0518/Echo)|映像エフェクト|つぎょ|
 |Searchable|[v1.0.0](https://github.com/leftcontroller0518/Searchable/releases/latest)|[Searchable](https://github.com/leftcontroller0518/Searchable)|ユーティリティ||
