@@ -37,7 +37,7 @@
 |ノード|[p-rer様](https://github.com/p-rer)|[Node](https://github.com/leftcontroller0518/Node)|[#17](https://github.com/p-rer/Node/pull/17)|
 |図形貼り付け|[HAIsanGames様](https://github.com/HAIsanGames813)|[AddShapeEffect](https://github.com/leftcontroller0518/AddShapeEffect)|[#3](https://github.com/HAIsanGames813/AddShapeEffect/pull/3)|
 |SinTachiePlugin|[sinβ様](https://github.com/sinBetaKun)|[SinTachiePlugin](https://github.com/leftcontroller0518/SinTachiePlugin)|[#28](https://github.com/sinBetaKun/SinTachiePlugin/pull/28)|
-|「物理演算」プラグイン|[いるかぁぁ様](https://github.com/Dolphin-kun)|[YMM4Physics2D](https://github.com/leftcontroller0518/YMM4Physics2D)|-|
+|「物理演算」プラグイン|[いるかぁぁ様](https://github.com/Dolphin-kun)|[YMM4Physics2D](https://github.com/leftcontroller0518/YMM4Physics2D)|[#6](https://github.com/Dolphin-kun/YMM4Physics2D/pull/6)|
 
 ### Not open to the public
 |プラグイン|没理由|依頼者|
@@ -74,4 +74,4 @@
 - [Botamochi](https://github.com/leftcontroller0518/Botamochi)
 
 ### Last Updated
-<!-- last_update -->2026-12-15 12:47<!-- /last_update -->
+<!-- last_update -->2026-12-15 12:48<!-- /last_update -->
