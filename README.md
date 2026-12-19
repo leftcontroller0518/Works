@@ -19,7 +19,7 @@
 |エラスティックベジェ|[1.1.0](https://github.com/leftcontroller0518/ElasticBezierEasing/releases/latest)|[ElasticBezierEasing](https://github.com/leftcontroller0518/ElasticBezierEasing)|イージング||
 |エフェクトブラウザ|[2.0.0](https://github.com/leftcontroller0518/EffectBrowserToolPlugin/releases/latest)|[EffectBrowserToolPlugin](https://github.com/leftcontroller0518/EffectBrowserToolPlugin)|ツール|まっちゃMC（一部）|
 |Blobinもどき|[1.1.0](https://github.com/leftcontroller0518/Blobin_modoki/releases/latest)|[Blobin_modoki](https://github.com/leftcontroller0518/Blobin_modoki)|映像エフェクト||
-|ColorPicker+|[1.1.0](https://github.com/leftcontroller0518/colorpicker_plus/releases/latest)|[colorpicker_plus](https://github.com/leftcontroller0518/colorpicker_plus)|ユーティリティ|きうい|
+|ColorPicker+|[2.0.0](https://github.com/leftcontroller0518/colorpicker_plus/releases/latest)|[colorpicker_plus](https://github.com/leftcontroller0518/colorpicker_plus)|ユーティリティ|きうい|
 |正多面体プラグイン|[v1.0.1](https://github.com/leftcontroller0518/RegularPolyhedron/releases/latest)|[RegularPolyhedron](https://github.com/leftcontroller0518/RegularPolyhedron)|図形||
 |画像ウィンドウ|[v1.0.0](https://leftcomtroller.booth.pm/items/8479645)|[ImageWindowFreeBoard](https://leftcomtroller.booth.pm/items/8479645)|ツール|あかゔい|
 |YMM4プラグインテンプレート|[v1.0.0](https://github.com/leftcontroller0518/YMM4plugin_template/releases/latest)|[YMM4plugin_template](https://github.com/leftcontroller0518/YMM4plugin_template)|テンプレート||
@@ -75,4 +75,4 @@
 - [Botamochi](https://github.com/leftcontroller0518/Botamochi)
 
 ### Last Updated
-<!-- last_update -->2026-12-18 14:26<!-- /last_update -->
+<!-- last_update -->2026-12-19 14:15<!-- /last_update -->
