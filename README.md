@@ -25,7 +25,7 @@
 |YMM4プラグインテンプレート|[v1.0.0](https://github.com/leftcontroller0518/YMM4plugin_template/releases/latest)|[YMM4plugin_template](https://github.com/leftcontroller0518/YMM4plugin_template)|テンプレート||
 |Slope Blur|[v1.0.0](https://github.com/leftcontroller0518/SlopeBlur/releases/latest)|[SlopeBlur](https://github.com/leftcontroller0518/SlopeBlur)|映像エフェクト||
 |YMM4.UiHookLib|-|[YMM4.UiHookLib](https://github.com/leftcontroller0518/YMM4.UiHookLib)|ライブラリ||
-|敷き詰めプラス (TilingPlus)|[v1.0.0](https://github.com/leftcontroller0518/TilingPlus/releases/latest)|[TilingPlus](https://github.com/leftcontroller0518/TilingPlus)|映像エフェクト||
+|敷き詰めプラス (TilingPlus)|[v1.1.0](https://github.com/leftcontroller0518/TilingPlus/releases/latest)|[TilingPlus](https://github.com/leftcontroller0518/TilingPlus)|映像エフェクト||
 
 ## Fork
 |プラグイン|元制作者様|リンク|PR|
@@ -75,4 +75,4 @@
 - [Botamochi](https://github.com/leftcontroller0518/Botamochi)
 
 ### Last Updated
-<!-- last_update -->2026-12-25 15:02<!-- /last_update -->
+<!-- last_update -->2026-12-26 14:55<!-- /last_update -->
